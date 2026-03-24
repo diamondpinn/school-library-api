@@ -70,6 +70,8 @@ Borrowing: Send a POST request to /api/books/<BOOK_ID>/borrow with the Student I
 
 Verification: Run GET /api/books. The response will automatically include full Student and Attendant details for all "OUT" books.
 
+API is protected by JWT
+
 📁 Project Structure
 Plaintext
 /school-library-api
